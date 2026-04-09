@@ -1,0 +1,14 @@
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\bin\Debug\net10.0\DexAnalysis.exe
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\bin\Debug\net10.0\DexAnalysis.deps.json
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\bin\Debug\net10.0\DexAnalysis.runtimeconfig.json
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\bin\Debug\net10.0\DexAnalysis.dll
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\bin\Debug\net10.0\DexAnalysis.pdb
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\DexAnalysis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\DexAnalysis.AssemblyInfoInputs.cache
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\DexAnalysis.AssemblyInfo.cs
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\DexAnalysis.csproj.CoreCompileInputs.cache
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\DexAnalysis.dll
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\refint\DexAnalysis.dll
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\DexAnalysis.pdb
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\DexAnalysis.genruntimeconfig.cache
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\ref\DexAnalysis.dll
