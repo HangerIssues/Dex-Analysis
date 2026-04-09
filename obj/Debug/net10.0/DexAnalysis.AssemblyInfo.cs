@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DexAnalysis")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3cd1c4e5721d2b2cdf01685aa592bcab8817c3da")]
 [assembly: System.Reflection.AssemblyProductAttribute("DexAnalysis")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DexAnalysis")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

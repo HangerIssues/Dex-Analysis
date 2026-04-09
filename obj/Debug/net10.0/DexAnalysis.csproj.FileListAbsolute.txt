@@ -12,3 +12,4 @@ C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\refint\DexA
 C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\DexAnalysis.pdb
 C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\DexAnalysis.genruntimeconfig.cache
 C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\ref\DexAnalysis.dll
+C:\Users\jakes\Projects\CsharpProjects\DexAnalysis\obj\Debug\net10.0\DexAnalysis.sourcelink.json
